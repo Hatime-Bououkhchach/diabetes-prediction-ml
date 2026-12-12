@@ -1,0 +1,41 @@
+"""Package principal pour le pipeline ML & XAI de prédiction du diabète."""
+
+from src.diabete.config import (
+    CLEAN_DATA_PATH,
+    CONFUSION_MATRIX_PATH,
+    CV_FOLDS,
+    DATA_DIR,
+    FEATURES,
+    IMAGES_DIR,
+    METRICS_COLUMNS,
+    METRICS_PATH,
+    MODEL_PATH,
+    RANDOM_STATE,
+    RAW_DATA_PATH,
+    SCALER_PATH,
+    SHAP_EXPLAINER_PATH,
+    SHAP_SUMMARY_PATH,
+    TARGET,
+    TEST_SIZE,
+    ZERO_AS_MISSING,
+)
+
+__all__ = [
+    "CLEAN_DATA_PATH",
+    "CONFUSION_MATRIX_PATH",
+    "CV_FOLDS",
+    "DATA_DIR",
+    "FEATURES",
+    "IMAGES_DIR",
+    "METRICS_COLUMNS",
+    "METRICS_PATH",
+    "MODEL_PATH",
+    "RANDOM_STATE",
+    "RAW_DATA_PATH",
+    "SCALER_PATH",
+    "SHAP_EXPLAINER_PATH",
+    "SHAP_SUMMARY_PATH",
+    "TARGET",
+    "TEST_SIZE",
+    "ZERO_AS_MISSING",
+]
